@@ -12,7 +12,7 @@
 This job use `Sauvola threshold` to remove background of a manuscript.
 
 The reuslt looks like this:
-![](https://i.imgur.com/sTnVwaL.png)
+![](https://i.imgur.com/2onLoUw.png)
 
 
 * Job Name: `Background Removal`
