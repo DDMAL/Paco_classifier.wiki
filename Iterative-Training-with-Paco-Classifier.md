@@ -1,5 +1,5 @@
 # Iterative Training with Paco Classifier
-![](https://i.imgur.com/U8tr22J.png)
+![](https://i.imgur.com/2onLoUw.png)
 
 1. Correct manuscripts with `background removal` and `pixel`.
 2. Train `paco classifier` with the manuscript you just corrected.
@@ -12,7 +12,7 @@
 This job use `Sauvola threshold` to remove background of a manuscript.
 
 The reuslt looks like this:
-![](https://i.imgur.com/2onLoUw.png)
+![](https://i.imgur.com/sTnVwaL.png)
 
 
 * Job Name: `Background Removal`
